@@ -116,9 +116,9 @@ exports.buyBook = async(req,res)=>{
 
             mode: "payment",
 
-            success_url: "http://localhost:5173/payment-success",
+            success_url: "https://book-store-ll69k8jtk-gaurimkumar.vercel.app/payment-success",
             
-            cancel_url: "http://localhost:5173/payment-cancel"
+            cancel_url: "https://book-store-ll69k8jtk-gaurimkumar.vercel.app/payment-cancel"
         });
 
 
